@@ -4,7 +4,7 @@
 
 **Generative intelligence for perception and action**
 
-[Website](https://taohu.me/lab/) · [Publications](https://taohu.me/lab/publications/) · [News](https://taohu.me/lab/news/) · [Join Us](https://taohu.me/lab/#join-us)
+[Website](https://hulab.page/) · [Publications](https://hulab.page/publications/) · [News](https://hulab.page/news/) · [Join Us](https://hulab.page/#join-us)
 
 </div>
 
@@ -18,14 +18,14 @@ VIBE Lab is a research group at [Huazhong University of Science and Technology (
 
 ## People
 
-The group is led by [Prof. Tao Hu](https://taohu.me/), a Full Professor at HUST. Meet our researchers and collaborators on the [VIBE Lab website](https://taohu.me/lab/#group-members).
+The group is led by [Prof. Tao Hu](https://taohu.me/), a Full Professor at HUST. Meet our researchers and collaborators on the [VIBE Lab website](https://hulab.page/#group-members).
 
 ## Join VIBE Lab
 
 We are recruiting PhD and master’s students and research assistants for **Fall 2028**. Bachelor’s and high school students are also welcome to join research projects in generative and embodied AI.
 
-[Apply by email](mailto:taohu620+application@gmail.com?subject=VIBE%20Lab%20Application) or read the [group information](https://taohu.me/lab/#join-us) before reaching out.
+[Apply by email](mailto:taohu620+application@gmail.com?subject=VIBE%20Lab%20Application) or read the [group information](https://hulab.page/#join-us) before reaching out.
 
 ## Explore
 
-Browse the repositories below for our research code and open-source projects. Paper links, project websites, and publication details are maintained on our [publications page](https://taohu.me/lab/publications/).
+Browse the repositories below for our research code and open-source projects. Paper links, project websites, and publication details are maintained on our [publications page](https://hulab.page/publications/).
